@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: epic-vaishali-25a94db286-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: epic-vaishali-25a94db286
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
